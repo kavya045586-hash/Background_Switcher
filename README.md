@@ -12,4 +12,4 @@ An interactive project built with **HTML, CSS, and JavaScript** that lets users 
 
 ---
 
-## 📂 Project Structure
+
